@@ -15,6 +15,6 @@ function updateEnemy() {
 }
 
 function drawEnemy() {
-  fill(255, 80, 80);
+  fill(255, 255, 80);
   square(enemyX, enemyY, 30);
 }
